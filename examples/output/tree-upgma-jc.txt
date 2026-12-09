@@ -1,0 +1,18 @@
+# examples/primates-rodents.fasta  taxa=6 sites=120 model=jukes-cantor method=upgma
+Newick: (Chicken:0.198641,((Mouse:0.044169,Rat:0.044169):0.073180,(Gorilla:0.044198,(Human:0.021434,Chimp:0.021434):0.022764):0.073151):0.081292);
+(root)
+|-- Chicken [0.198641]
+`-- * [0.081292]
+    |-- * [0.073180]
+    |   |-- Mouse [0.044169]
+    |   `-- Rat [0.044169]
+    `-- * [0.073151]
+        |-- Gorilla [0.044198]
+        `-- * [0.022764]
+            |-- Human [0.021434]
+            `-- Chimp [0.021434]
+total branch length: 0.624432
+cophenetic correlation: 0.950993
+max |input - patristic|: 0.089965
+ultrametric (tol 1e-9): true
+

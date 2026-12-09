@@ -1,0 +1,17 @@
+# examples/primates-rodents.fasta  taxa=6 sites=120 model=kimura-2p method=nj
+Newick: (Chicken:0.292638,(Mouse:0.036035,Rat:0.052309):0.142674,(Gorilla:0.047546,(Human:0.015550,Chimp:0.027325):0.019416):0.006209);
+(root)
+|-- Chicken [0.292638]
+|-- * [0.142674]
+|   |-- Mouse [0.036035]
+|   `-- Rat [0.052309]
+`-- * [0.006209]
+    |-- Gorilla [0.047546]
+    `-- * [0.019416]
+        |-- Human [0.015550]
+        `-- Chimp [0.027325]
+total branch length: 0.639702
+cophenetic correlation: 0.998083
+max |input - patristic|: 0.015984
+ultrametric (tol 1e-9): false
+

@@ -1,0 +1,81 @@
+# examples/small.fasta  taxa=4 sites=20 model=p-distance method=nj
+Newick: (Gamma:0.000000,Delta:0.200000,(Alpha:0.000000,Beta:0.050000):0.050000);
+(root)
+|-- Gamma [0.000000]
+|-- Delta [0.200000]
+`-- * [0.050000]
+    |-- Alpha [0.000000]
+    `-- Beta [0.050000]
+total branch length: 0.300000
+cophenetic correlation: 1.000000
+max |input - patristic|: 0.000000
+ultrametric (tol 1e-9): false
+
+# examples/small.fasta  taxa=4 sites=20 model=p-distance method=upgma
+Newick: (Delta:0.125000,(Gamma:0.037500,(Alpha:0.025000,Beta:0.025000):0.012500):0.087500);
+(root)
+|-- Delta [0.125000]
+`-- * [0.087500]
+    |-- Gamma [0.037500]
+    `-- * [0.012500]
+        |-- Alpha [0.025000]
+        `-- Beta [0.025000]
+total branch length: 0.312500
+cophenetic correlation: 0.943669
+max |input - patristic|: 0.050000
+ultrametric (tol 1e-9): true
+
+# examples/small.fasta  taxa=4 sites=20 model=jukes-cantor method=nj
+Newick: (Alpha:-0.007778,Beta:0.059523,(Gamma:-0.015729,Delta:0.248345):0.069392);
+(root)
+|-- Alpha [-0.007778]
+|-- Beta [0.059523]
+`-- * [0.069392]
+    |-- Gamma [-0.015729]
+    `-- Delta [0.248345]
+total branch length: 0.353753
+cophenetic correlation: 0.999293
+max |input - patristic|: 0.005860
+ultrametric (tol 1e-9): false
+
+# examples/small.fasta  taxa=4 sites=20 model=jukes-cantor method=upgma
+Newick: (Delta:0.153306,(Gamma:0.039768,(Alpha:0.025872,Beta:0.025872):0.013895):0.113538);
+(root)
+|-- Delta [0.153306]
+`-- * [0.113538]
+    |-- Gamma [0.039768]
+    `-- * [0.013895]
+        |-- Alpha [0.025872]
+        `-- Beta [0.025872]
+total branch length: 0.372251
+cophenetic correlation: 0.931378
+max |input - patristic|: 0.076508
+ultrametric (tol 1e-9): true
+
+# examples/small.fasta  taxa=4 sites=20 model=kimura-2p method=nj
+Newick: (Alpha:-0.010697,Beta:0.062684,(Gamma:-0.021382,Delta:0.260660):0.075615);
+(root)
+|-- Alpha [-0.010697]
+|-- Beta [0.062684]
+`-- * [0.075615]
+    |-- Gamma [-0.021382]
+    `-- Delta [0.260660]
+total branch length: 0.366880
+cophenetic correlation: 0.998705
+max |input - patristic|: 0.008451
+ultrametric (tol 1e-9): false
+
+# examples/small.fasta  taxa=4 sites=20 model=kimura-2p method=upgma
+Newick: (Delta:0.160636,(Gamma:0.040113,(Alpha:0.025993,Beta:0.025993):0.014120):0.120523);
+(root)
+|-- Delta [0.160636]
+`-- * [0.120523]
+    |-- Gamma [0.040113]
+    `-- * [0.014120]
+        |-- Alpha [0.025993]
+        `-- Beta [0.025993]
+total branch length: 0.387379
+cophenetic correlation: 0.925888
+max |input - patristic|: 0.086138
+ultrametric (tol 1e-9): true
+
